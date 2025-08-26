@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deshi Deals</title>
+    <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon">
+    <!-- daisy UI cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <!-- tailwind cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <header class="shadow-md py-3">
+        <div class="flex justify-center items-center gap-2">
+            <img src="./assets/logo.png" alt="" class="w-20">
+            <div>
+                <h1 class="text-[#E71580] text-[48px]">Deshi <span class="font-bold">Deals</span></h1>
+                <p class="text-[#797075] text-[20px]">Cheap Price , Best Quality</p>
+            </div>
+        </div>
+    </header>
+    <main>
+        <!-- hero section -->
+        <section>
+            <div class="flex justify-center items-center bg-gradient-to-t from-[#F6DDEA] to-[#FFFFFF] h-[900px]">
+                <div class="max-w-[1250px] mx-auto mt-[200px]">
+                    <h1 class="text-[50px] font-bold">Purchase TK 200 or above & get
+                        <span class="text-[#E527B2]">20% off</span>
+                    </h1>
+                    <div class="flex items-center justify-center gap-[27px] mt-7">
+                        <p>Use Promo Code</p>
+                        <button class="bg-[#E527B2] text-white px-10 py-3 rounded-[8px]">SELL200</button>
+                    </div>
+                    <div class="mt-24">
+                        <img src="./assets/hero-bg.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- product & cart section -->
+        <section class="w-11/12 mx-auto mt-[200px] grid grid-cols-12 gap-12 mb-40">
+            <div id="product-box" class="col-span-9">
+                <div>
+                    <h1 class="text-[40px] font-semibold">Kitchenware</h1>
+                    <div class="grid grid-cols-3 gap-10">
+                        <div class="card bg-base-100 shadow-sm">
+                            <figure class="bg-[#F4F1F1] m-5 rounded-[8px]">
+                                <img src="./assets/kitchen-1.png"
+                                    alt="Shoes" class="rounded-xl" />
+                            </figure>
+                            <div class="card-body items-center text-center">
+                                <img src="./assets/Group 14.png" alt="">
+                                <h2 class="card-title">K. Accessories</h2>
+                                <p> <span>200</span>TK</p>
+
+                                <div class="m-5">
+                                    <button class="btn btn-primary bg-[#E527B2] text-white btn-block border-none cart-btn">Add to cart</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card bg-base-100 shadow-sm">
+                            <figure class="bg-[#F4F1F1] m-5 rounded-[8px]">
+                                <img src="./assets/kitchen-2.png"
+                                    alt="Shoes" class="rounded-xl" />
+                            </figure>
+                            <div class="card-body items-center text-center">
+                                <img src="./assets/Group 15.png" alt="">
+                                <h2 class="card-title">K. Accessories</h2>
+                                <p> <span>300</span>TK</p>
+
+                                <div class="m-5">
+                                    <button class="btn btn-primary bg-[#E527B2] text-white btn-block border-none cart-btn">Add to cart</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card bg-base-100 shadow-sm">
+                            <figure class="bg-[#F4F1F1] m-5 rounded-[8px]">
+                                <img src="./assets/kitchen-3.png"
+                                    alt="Shoes" class="rounded-xl" />
+                            </figure>
+                            <div class="card-body items-center text-center">
+                                <img src="./assets/Group 16.png" alt="">
+                                <h2 class="card-title">Non-stick cooker</h2>
+                                <p> <span>500</span>TK</p>
+
+                                <div class="m-5">
+                                    <button class="btn btn-primary bg-[#E527B2] text-white border-none btn-block cart-btn">Add to cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <aside id="cart-box" class="col-span-3">
+                <div class="bg-[#FFFFFF] p-5">
+                <h1>Have coupon?</h1>
+                <div class="join mt-5">
+                <input class="input join-item" placeholder="Coupon code" />
+                <button class="btn join-item rounded-r-[8px] bg-[#E527B2] text-white">Apply</button>
+                </div>
+                </div>
+                <div class="cart-box bg-white mt-10 p-5">
+                <h2 class="font-bold">Cart</h2>
+                <button class="btn bg-[#E527B2] text-white" id="btn-clear">Remove</button>
+                <div class="space-y-5" id="cart-container"></div>
+                <div class="">
+                  <h2>Total Price: <span id="total-price">0</span> TK</h2>
+                  <h2>Discount: <span>500</span></h2>
+                  <h2>Total Quantity: <span id="total-quantity">0</span> Items</h2>
+                  <button class="btn bg-[#E527B2] text-white btn-block">
+                    Make Purchase
+                  </button>
+            </div>
+          </div>
+            </aside>
+        </section>
+
+    </main>
+
+
+    <script src="./script/script.js"></script>
+</body>
+
+</html>
